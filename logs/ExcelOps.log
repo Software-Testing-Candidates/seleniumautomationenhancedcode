@@ -1,0 +1,132 @@
+2025-11-04 18:48:33 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_184833_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:48:33 INFO Excel Updated → Row 1, Column: Status = PASS
+2025-11-04 18:48:33 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_184833_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:48:33 INFO Excel Updated → Row 1, Column: ActualResult = Dashboard
+2025-11-04 18:48:33 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_184833_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:48:33 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-04 18:48:33
+2025-11-04 18:49:43 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_184943_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:49:43 INFO Excel Updated → Row 2, Column: Status = FAIL
+2025-11-04 18:49:43 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_184943_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:49:43 INFO Excel Updated → Row 2, Column: ActualResult = *Email is required
+2025-11-04 18:49:43 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_184943_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:49:43 INFO Excel Updated → Row 2, Column: ExecutionTime = 2025-11-04 18:49:43
+2025-11-04 18:51:37 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_185137_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:51:37 INFO Excel Updated → Row 3, Column: Status = FAIL
+2025-11-04 18:51:37 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185137_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:51:37 INFO Excel Updated → Row 3, Column: ActualResult = No visible error message
+2025-11-04 18:51:37 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185137_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:51:37 INFO Excel Updated → Row 3, Column: ExecutionTime = 2025-11-04 18:51:37
+2025-11-04 18:53:30 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_185330_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:30 INFO Excel Updated → Row 4, Column: Status = FAIL
+2025-11-04 18:53:30 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185330_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:31 INFO Excel Updated → Row 4, Column: ActualResult = No visible error message
+2025-11-04 18:53:31 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_185331_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:31 INFO Excel Updated → Row 4, Column: ExecutionTime = 2025-11-04 18:53:31
+2025-11-04 18:53:43 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_185343_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:43 INFO Deleted old backup (exceeded limit): Backup_20251104_184833_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:43 INFO Excel Updated → Row 5, Column: Status = FAIL
+2025-11-04 18:53:43 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185343_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:43 INFO Excel Updated → Row 5, Column: ActualResult = Password incorrect.
+close
+2025-11-04 18:53:43 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185343_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:43 INFO Excel Updated → Row 5, Column: ExecutionTime = 2025-11-04 18:53:43
+2025-11-04 18:53:54 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251104_185354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:54 INFO Deleted old backup (exceeded limit): Backup_20251104_184943_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:54 INFO Excel Updated → Row 6, Column: Status = FAIL
+2025-11-04 18:53:54 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:54 INFO Excel Updated → Row 6, Column: ActualResult = User Details Not found
+close
+2025-11-04 18:53:54 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251104_185354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-04 18:53:54 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-04 18:53:54
+2025-11-05 10:12:44 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101244_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:12:44 INFO Deleted old backup (exceeded limit): Backup_20251104_185137_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:12:45 INFO Excel Updated → Row 1, Column: Status = PASS
+2025-11-05 10:12:45 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101245_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:12:45 INFO Deleted old backup (exceeded limit): Backup_20251104_185330_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:12:45 INFO Excel Updated → Row 1, Column: ActualResult = Dashboard
+2025-11-05 10:12:45 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101245_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:12:45 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-05 10:12:45
+2025-11-05 10:13:54 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:13:54 INFO Deleted old backup (exceeded limit): Backup_20251104_185331_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:13:54 INFO Excel Updated → Row 2, Column: Status = FAIL
+2025-11-05 10:13:54 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:13:55 INFO Excel Updated → Row 2, Column: ActualResult = *Email is required
+2025-11-05 10:13:55 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101355_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:13:55 INFO Deleted old backup (exceeded limit): Backup_20251104_185343_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:13:55 INFO Excel Updated → Row 2, Column: ExecutionTime = 2025-11-05 10:13:55
+2025-11-05 10:15:47 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101547_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:15:47 INFO Deleted old backup (exceeded limit): Backup_20251104_185354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:15:47 INFO Excel Updated → Row 3, Column: Status = FAIL
+2025-11-05 10:15:47 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101547_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:15:47 INFO Excel Updated → Row 3, Column: ActualResult = No visible error message
+2025-11-05 10:15:47 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101547_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:15:48 INFO Excel Updated → Row 3, Column: ExecutionTime = 2025-11-05 10:15:47
+2025-11-05 10:17:41 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101741_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:41 INFO Deleted old backup (exceeded limit): Backup_20251105_101244_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:41 INFO Excel Updated → Row 4, Column: Status = FAIL
+2025-11-05 10:17:41 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101741_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:41 INFO Excel Updated → Row 4, Column: ActualResult = No visible error message
+2025-11-05 10:17:41 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101741_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:41 INFO Excel Updated → Row 4, Column: ExecutionTime = 2025-11-05 10:17:41
+2025-11-05 10:17:52 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101752_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:52 INFO Deleted old backup (exceeded limit): Backup_20251105_101245_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:52 INFO Excel Updated → Row 5, Column: Status = FAIL
+2025-11-05 10:17:52 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101752_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:52 INFO Excel Updated → Row 5, Column: ActualResult = Password incorrect.
+close
+2025-11-05 10:17:52 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101752_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:17:52 INFO Excel Updated → Row 5, Column: ExecutionTime = 2025-11-05 10:17:52
+2025-11-05 10:18:03 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_101803_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:18:03 INFO Deleted old backup (exceeded limit): Backup_20251105_101354_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:18:03 INFO Excel Updated → Row 6, Column: Status = FAIL
+2025-11-05 10:18:03 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101803_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:18:03 INFO Excel Updated → Row 6, Column: ActualResult = User Details Not found
+close
+2025-11-05 10:18:03 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_101803_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:18:03 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-05 10:18:03
+2025-11-05 10:52:07 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105207_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:52:07 INFO Deleted old backup (exceeded limit): Backup_20251105_101355_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:52:07 INFO Excel Updated → Row 1, Column: Status = PASS
+2025-11-05 10:52:07 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105207_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:52:07 INFO Excel Updated → Row 1, Column: ActualResult = Dashboard
+2025-11-05 10:52:07 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105207_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:52:07 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-05 10:52:07
+2025-11-05 10:53:16 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105316_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:53:16 INFO Deleted old backup (exceeded limit): Backup_20251105_101547_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:53:16 INFO Excel Updated → Row 2, Column: Status = PASS
+2025-11-05 10:53:16 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105316_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:53:16 INFO Excel Updated → Row 2, Column: ActualResult = *Email is required
+2025-11-05 10:53:16 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105316_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:53:16 INFO Excel Updated → Row 2, Column: ExecutionTime = 2025-11-05 10:53:16
+2025-11-05 10:55:08 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105508_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:55:08 INFO Deleted old backup (exceeded limit): Backup_20251105_101741_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:55:08 INFO Excel Updated → Row 3, Column: Status = FAIL
+2025-11-05 10:55:08 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105508_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:55:09 INFO Excel Updated → Row 3, Column: ActualResult = No visible error message
+2025-11-05 10:55:09 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105509_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:55:09 INFO Deleted old backup (exceeded limit): Backup_20251105_101752_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:55:09 INFO Excel Updated → Row 3, Column: ExecutionTime = 2025-11-05 10:55:09
+2025-11-05 10:57:01 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105701_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:01 INFO Deleted old backup (exceeded limit): Backup_20251105_101803_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:01 INFO Excel Updated → Row 4, Column: Status = FAIL
+2025-11-05 10:57:01 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105701_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:02 INFO Excel Updated → Row 4, Column: ActualResult = No visible error message
+2025-11-05 10:57:02 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105702_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:02 INFO Deleted old backup (exceeded limit): Backup_20251105_105207_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:02 INFO Excel Updated → Row 4, Column: ExecutionTime = 2025-11-05 10:57:02
+2025-11-05 10:57:12 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105712_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:12 INFO Deleted old backup (exceeded limit): Backup_20251105_105316_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:12 INFO Excel Updated → Row 5, Column: Status = FAIL
+2025-11-05 10:57:12 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105712_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:12 INFO Excel Updated → Row 5, Column: ActualResult = Password incorrect.
+close
+2025-11-05 10:57:12 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105712_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:12 INFO Excel Updated → Row 5, Column: ExecutionTime = 2025-11-05 10:57:12
+2025-11-05 10:57:23 INFO Backup created: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation/backups/Backup_20251105_105723_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:23 INFO Deleted old backup (exceeded limit): Backup_20251105_105508_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:23 INFO Excel Updated → Row 6, Column: Status = FAIL
+2025-11-05 10:57:23 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105723_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:23 INFO Excel Updated → Row 6, Column: ActualResult = User Details Not found
+close
+2025-11-05 10:57:23 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105723_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-05 10:57:23 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-05 10:57:23

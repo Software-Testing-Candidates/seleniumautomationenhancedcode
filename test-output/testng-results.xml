@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T10:51:51 IST" name="Default suite" finished-at="2025-11-05T10:57:24 IST" duration-ms="332514">
+    <groups>
+    </groups>
+    <test started-at="2025-11-05T10:51:51 IST" name="Default test" finished-at="2025-11-05T10:57:24 IST" duration-ms="332514">
+      <class name="testPages.LoginPage_Tests2">
+        <test-method is-config="true" signature="setupMethod()[pri:0, instance:testPages.LoginPage_Tests2@740773a3]" started-at="2025-11-05T10:51:51 IST" name="setupMethod" finished-at="2025-11-05T10:52:01 IST" duration-ms="9930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="testLoginCombinations()[pri:0, instance:testPages.LoginPage_Tests2@740773a3]" started-at="2025-11-05T10:52:01 IST" name="testLoginCombinations" finished-at="2025-11-05T10:57:24 IST" duration-ms="322536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginCombinations -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:testPages.LoginPage_Tests2@740773a3]" started-at="2025-11-05T10:57:24 IST" name="cleanUp" finished-at="2025-11-05T10:57:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- testPages.LoginPage_Tests2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
