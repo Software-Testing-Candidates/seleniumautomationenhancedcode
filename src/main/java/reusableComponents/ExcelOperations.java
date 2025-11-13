@@ -28,10 +28,26 @@ public class ExcelOperations {
     private static final int BACKUP_RETENTION_DAYS = 7;
 
     public ExcelOperations(String excelFile, String sheetName) {
-        this.filePath = System.getProperty("user.dir") + excelFile;
+        // If the passed path is absolute, use it as-is. Otherwise prepend project root.
+        File candidate = new File(excelFile);
+        if (candidate.isAbsolute()) {
+            this.filePath = excelFile;
+        } else {
+            String projectRoot = System.getProperty("user.dir");
+            if (excelFile.startsWith(File.separator) || excelFile.startsWith("/") || excelFile.startsWith("\\")) {
+                this.filePath = projectRoot + excelFile;
+            } else {
+                this.filePath = projectRoot + File.separator + excelFile;
+            }
+        }
+
         this.sheetName = sheetName;
         initDirectories();
         checkAndRestoreIfCorrupted();
+
+        // debug line — you can remove after verification
+        System.out.println("ExcelOperations: resolved filePath = " + this.filePath);
+        log("INFO", "ExcelOperations resolved filePath = " + this.filePath);
     }
 
     /** Initialize required directories */

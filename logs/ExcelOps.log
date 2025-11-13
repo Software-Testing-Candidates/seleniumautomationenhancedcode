@@ -130,3 +130,109 @@ close
 close
 2025-11-05 10:57:23 ERROR Failed to create backup: C:\Users\BEST SOLUTION\Documents\KodeIQ\APMT_Automation\backups\Backup_20251105_105723_LoginCombinations_Pos_Neg2.xlsx.bak
 2025-11-05 10:57:23 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-05 10:57:23
+2025-11-14 02:32:23 WARN Excel file corrupted → attempting restore
+2025-11-14 02:32:23 ERROR Failed to restore from backup: Illegal char <:> at index 62: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcodeC:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\src\test\resources\testData\LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 02:51:48 WARN Excel file corrupted → attempting restore
+2025-11-14 02:51:48 ERROR Failed to restore from backup: Illegal char <:> at index 62: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcodeC:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\src\test\resources\testData\LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 02:57:59 WARN Excel file corrupted → attempting restore
+2025-11-14 02:57:59 ERROR Failed to restore from backup: Illegal char <:> at index 62: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcodeC:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\src\test\resources\testData\LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 03:05:00 WARN Excel file corrupted → attempting restore
+2025-11-14 03:05:00 ERROR Failed to restore from backup: Illegal char <:> at index 62: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcodeC:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\src\test\resources\testData\LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 04:44:11 WARN Excel file corrupted → attempting restore
+2025-11-14 04:44:11 ERROR Failed to restore from backup: Illegal char <:> at index 62: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcodeC:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\src\test\resources\testData\LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 04:49:36 INFO ExcelOperations resolved filePath = C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/src/test/resources/testData/LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 04:49:47 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_044947_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:47 INFO Deleted old backup (exceeded limit): Backup_20251105_105723_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:47 INFO Excel Updated → Row 1, Column: Status = FAIL
+2025-11-14 04:49:47 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_044947_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:47 INFO Excel Updated → Row 1, Column: ActualResult = Invalid email or password
+2025-11-14 04:49:47 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_044947_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:48 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-14 04:49:47
+2025-11-14 04:49:58 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_044958_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:58 INFO Deleted old backup (exceeded limit): Backup_20251105_105712_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:58 INFO Excel Updated → Row 2, Column: Status = FAIL
+2025-11-14 04:49:58 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_044958_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:58 INFO Excel Updated → Row 2, Column: ActualResult = Please enter both email and password
+2025-11-14 04:49:58 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_044958_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:49:58 INFO Excel Updated → Row 2, Column: ExecutionTime = 2025-11-14 04:49:58
+2025-11-14 04:50:07 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_045007_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:07 INFO Deleted old backup (exceeded limit): Backup_20251105_105702_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:07 INFO Excel Updated → Row 3, Column: Status = FAIL
+2025-11-14 04:50:07 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045007_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:07 INFO Excel Updated → Row 3, Column: ActualResult = Please enter both email and password
+2025-11-14 04:50:07 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045007_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:07 INFO Excel Updated → Row 3, Column: ExecutionTime = 2025-11-14 04:50:07
+2025-11-14 04:50:17 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_045017_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:17 INFO Deleted old backup (exceeded limit): Backup_20251105_105701_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:17 INFO Excel Updated → Row 4, Column: Status = FAIL
+2025-11-14 04:50:17 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045017_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:17 INFO Excel Updated → Row 4, Column: ActualResult = Please enter both email and password
+2025-11-14 04:50:17 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045017_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:17 INFO Excel Updated → Row 4, Column: ExecutionTime = 2025-11-14 04:50:17
+2025-11-14 04:50:26 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_045026_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:26 INFO Deleted old backup (exceeded limit): Backup_20251105_105509_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:27 INFO Excel Updated → Row 5, Column: Status = FAIL
+2025-11-14 04:50:27 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_045027_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:27 INFO Deleted old backup (exceeded limit): Backup_20251114_044947_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:27 INFO Excel Updated → Row 5, Column: ActualResult = Invalid email or password
+2025-11-14 04:50:27 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045027_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:27 INFO Excel Updated → Row 5, Column: ExecutionTime = 2025-11-14 04:50:27
+2025-11-14 04:50:36 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_045036_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:36 INFO Deleted old backup (exceeded limit): Backup_20251114_044958_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:36 INFO Excel Updated → Row 6, Column: Status = FAIL
+2025-11-14 04:50:36 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045036_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:36 INFO Excel Updated → Row 6, Column: ActualResult = Invalid email or password
+2025-11-14 04:50:36 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_045036_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 04:50:36 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-14 04:50:36
+2025-11-14 05:00:00 INFO ExcelOperations resolved filePath = C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/src/test/resources/testData/LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 05:00:09 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050009_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:00:09 INFO Deleted old backup (exceeded limit): Backup_20251114_045007_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:00:10 INFO Excel Updated → Row 1, Column: Status = FAIL
+2025-11-14 05:00:10 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050010_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:00:10 INFO Deleted old backup (exceeded limit): Backup_20251114_045017_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:00:10 INFO Excel Updated → Row 1, Column: ActualResult = Invalid email or password
+2025-11-14 05:00:10 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050010_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:00:10 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-14 05:00:10
+2025-11-14 05:05:47 INFO ExcelOperations resolved filePath = C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/src/test/resources/testData/LoginCombinations_Pos_Neg2.xlsx
+2025-11-14 05:05:51 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050551_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:05:51 INFO Deleted old backup (exceeded limit): Backup_20251114_045026_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:05:51 INFO Excel Updated → Row 1, Column: Status = PASS
+2025-11-14 05:05:51 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050551_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:05:51 INFO Excel Updated → Row 1, Column: ActualResult = Dashboard
+2025-11-14 05:05:51 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050551_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:05:52 INFO Excel Updated → Row 1, Column: ExecutionTime = 2025-11-14 05:05:51
+2025-11-14 05:06:01 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050601_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:01 INFO Deleted old backup (exceeded limit): Backup_20251114_045027_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:01 INFO Excel Updated → Row 2, Column: Status = FAIL
+2025-11-14 05:06:01 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050601_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:01 INFO Excel Updated → Row 2, Column: ActualResult = Please enter both email and password
+2025-11-14 05:06:01 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050601_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:01 INFO Excel Updated → Row 2, Column: ExecutionTime = 2025-11-14 05:06:01
+2025-11-14 05:06:11 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050611_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:11 INFO Deleted old backup (exceeded limit): Backup_20251114_045036_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:11 INFO Excel Updated → Row 3, Column: Status = FAIL
+2025-11-14 05:06:11 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050611_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:11 INFO Excel Updated → Row 3, Column: ActualResult = Please enter both email and password
+2025-11-14 05:06:11 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050611_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:11 INFO Excel Updated → Row 3, Column: ExecutionTime = 2025-11-14 05:06:11
+2025-11-14 05:06:20 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050620_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:20 INFO Deleted old backup (exceeded limit): Backup_20251114_050009_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:20 INFO Excel Updated → Row 4, Column: Status = FAIL
+2025-11-14 05:06:20 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050620_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:20 INFO Excel Updated → Row 4, Column: ActualResult = Please enter both email and password
+2025-11-14 05:06:20 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050620_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:21 INFO Excel Updated → Row 4, Column: ExecutionTime = 2025-11-14 05:06:20
+2025-11-14 05:06:30 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050630_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:30 INFO Deleted old backup (exceeded limit): Backup_20251114_050010_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:30 INFO Excel Updated → Row 5, Column: Status = FAIL
+2025-11-14 05:06:30 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050630_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:30 INFO Excel Updated → Row 5, Column: ActualResult = Invalid email or password
+2025-11-14 05:06:30 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050630_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:30 INFO Excel Updated → Row 5, Column: ExecutionTime = 2025-11-14 05:06:30
+2025-11-14 05:06:40 INFO Backup created: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode/backups/Backup_20251114_050640_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:40 INFO Deleted old backup (exceeded limit): Backup_20251114_050551_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:40 INFO Excel Updated → Row 6, Column: Status = FAIL
+2025-11-14 05:06:40 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050640_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:40 INFO Excel Updated → Row 6, Column: ActualResult = Invalid email or password
+2025-11-14 05:06:40 ERROR Failed to create backup: C:\Aasawari\AutomationProjects\seleniumautomationenhancedcode\backups\Backup_20251114_050640_LoginCombinations_Pos_Neg2.xlsx.bak
+2025-11-14 05:06:40 INFO Excel Updated → Row 6, Column: ExecutionTime = 2025-11-14 05:06:40
